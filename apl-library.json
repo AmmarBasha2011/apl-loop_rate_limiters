@@ -1,0 +1,20 @@
+{
+  "name": "loop_rate_limiters",
+  "package": "loop-rate-limiters",
+  "version": "1.0.0",
+  "title": "مكتبة loop_rate_limiters — مكتبة loop_rate_limiters للغة APL للغة APL",
+  "description": "مكتبة loop_rate_limiters للغة APL. كلمات عربية للغة APL تلف حزمة loop_rate_limiters.",
+  "entry": "loop_rate_limiters_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "loop-rate-limiters"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "loop_rate_limiters"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-loop_rate_limiters"
+}
